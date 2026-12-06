@@ -36,8 +36,8 @@ export interface CertificateItem {
   imageSrc: string;
 }
 
-export const PORTRAIT_SRC = '/assets/aistudio/WhatsApp_Image_2026-12-04_at_2.28.31_AM_a01455c4.jpeg';
-export const BENHA_LOGO_SRC = '/assets/aistudio/download_3bc8d1b9.png';
+export const PORTRAIT_SRC = 'assets/aistudio/WhatsApp_Image_2026-12-04_at_2.28.31_AM_a01455c4.jpeg';
+export const BENHA_LOGO_SRC = 'assets/aistudio/download_3bc8d1b9.png';
 
 export const PROFILE = {
   email: 'malakeldesoky855@gmail.com',
