@@ -106,7 +106,7 @@ export const CERTIFICATES: CertificateItem[] = [
     },
     badgeCode: 'ORIENT · AI',
     accentColor: '#0f2942',
-    imageSrc: '/assets/aistudio/WhatsApp_Image_2026-12-04_at_2.23.47_AM_3750e0af.jpeg',
+    imageSrc: 'assets/aistudio/WhatsApp_Image_2026-12-04_at_2.23.47_AM_3750e0af.jpeg',
   },
   {
     id: 'cisco-ds',
@@ -126,7 +126,7 @@ export const CERTIFICATES: CertificateItem[] = [
     },
     badgeCode: 'CISCO · DS',
     accentColor: '#168aad',
-    imageSrc: '/assets/aistudio/1784995826391_c8a2386a.jpg',
+    imageSrc: 'assets/aistudio/1784995826391_c8a2386a.jpg',
   },
   {
     id: 'itida-camp',
@@ -146,7 +146,7 @@ export const CERTIFICATES: CertificateItem[] = [
     },
     badgeCode: 'ITIDA · DA',
     accentColor: '#9c6d42',
-    imageSrc: '/assets/aistudio/1777389113056_e6fcd14c.jpg',
+    imageSrc: 'assets/aistudio/1777389113056_e6fcd14c.jpg',
   },
 ];
 
@@ -363,7 +363,7 @@ export const PROJECTS: ProjectItem[] = [
           en: 'Page 1: Claims Financial Performance — 25.01bn claims volume across 20K records (2020–2025)',
           ar: 'الصفحة 1: الأداء المالي للمطالبات — إجمالي 25.01 مليار عبر 20 ألف مطالبة (2020–2025)',
         },
-        imageSrc: '/assets/aistudio/1796339750079_image_1382c204.png',
+        imageSrc: 'assets/aistudio/1796339750079_image_1382c204.png',
         imageAlt: {
           en: 'Power BI Claims Financial Performance dashboard showing 20K claims, 25.01bn claim amount, 25% fraud rate, 24.95bn net payout, and trends by year, admission, service type, and age group',
           ar: 'لوحة Power BI للأداء المالي للمطالبات تظهر 20 ألف مطالبة وإجمالي 25.01 مليار ومعدل احتيال 25%',
@@ -378,7 +378,7 @@ export const PROJECTS: ProjectItem[] = [
           en: 'Page 2: Fraud Analysis — 6.48bn fraudulent claims across 5K cases, specialty & provider breakdown',
           ar: 'الصفحة 2: تحليل الاحتيال — 6.48 مليار مطالبات احتيالية عبر 5 آلاف حالة وتوزيعها حسب التخصص ونوع المزود',
         },
-        imageSrc: '/assets/aistudio/1796339778217_image_b51d8e1f.png',
+        imageSrc: 'assets/aistudio/1796339778217_image_b51d8e1f.png',
         imageAlt: {
           en: 'Power BI Fraud Analysis dashboard showing 25% fraud rate, 6.48bn fraudulent claims, 5K count, 1.30M avg, and breakdown by specialty, service type, provider type, and age group',
           ar: 'لوحة Power BI لتحليل الاحتيال تظهر 6.48 مليار مطالبات احتيالية ونسبة الاحتيال حسب التخصص والخدمة',
@@ -393,7 +393,7 @@ export const PROJECTS: ProjectItem[] = [
           en: 'Page 3: Provider Performance — 13K providers, 1.93M avg claim per provider, city & distance metrics',
           ar: 'الصفحة 3: أداء مقدمي الخدمة — 13 ألف مزود بمتوسط 1.93 مليون لكل مزود وتوزيع المدن والمسافات',
         },
-        imageSrc: '/assets/aistudio/1796339803863_image_7b84e9f4.png',
+        imageSrc: 'assets/aistudio/1796339803863_image_7b84e9f4.png',
         imageAlt: {
           en: 'Power BI Provider Performance dashboard showing 13K providers, 10.02 avg previous claims, 1.93M avg claim amount, city curve, and provider type breakdown',
           ar: 'لوحة Power BI لأداء مقدمي الخدمة تظهر 13 ألف مزود ومتوسط المطالبات وتوزيع المدن',
@@ -460,7 +460,7 @@ export const PROJECTS: ProjectItem[] = [
           en: 'Sales Performance Dashboard — 601K Sales, 283.62K Profit, 47.22% Margin across 6 MENA countries',
           ar: 'لوحة أداء المبيعات — مبيعات 601K وأرباح 283.62K وهامش ربح 47.22% عبر 6 دول عربية',
         },
-        imageSrc: '/assets/aistudio/1796339722387_image_fccfc8dc.png',
+        imageSrc: 'assets/aistudio/1796339722387_image_fccfc8dc.png',
         imageAlt: {
           en: 'Power BI Sales Performance Dashboard showing 601K total sales, 283.62K profit, 900 orders, 47.22% margin, 6.94% return rate, and breakdowns by month, category, product, segment, and country',
           ar: 'لوحة Power BI لأداء المبيعات تظهر 601K مبيعات وإجمالي أرباح 283.62K عبر 6 دول عربية',
